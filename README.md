@@ -97,5 +97,3 @@ This project demonstrates how **SQL can be applied to real-world banking systems
 
 ## 👩‍💻 Author
 **Rukhsar Shirgaonkar**
-**Rukhsar Shirgaonkar**  
-SQL Developer | Fresher  
